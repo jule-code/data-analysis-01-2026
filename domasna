@@ -1,0 +1,69 @@
+#  Zadac 1 : Da se napravi programa vo koja korisnikot ke vnese 2 broevi i da se proveri dali zbirot e pomal od 100
+
+a = int(input("Внеси прв : "))
+b = int(input("Внеси втор број: ")) 
+
+zbir = a + b
+
+if zbir < 100:
+    print("Збирот е помал од 100")
+else:
+    print("Збирот НЕ е помал од 100")
+
+
+# Zadaca 2 : Da se napravi programa vo koja korisnikot ke vnese godina na ragjanje, ke se presmeta kolku godini e i da se odredi dali e maloleten ili polnoleten
+
+godina_ragjanje = int(input("Внеси година на раѓање: "))
+tekovna_godina = 2026
+
+godini = tekovna_godina - godina_ragjanje
+print("Имате", godini, "години")
+
+if godini < 18:
+    print("Малолетен/на")
+else:
+    print("Полнолетен/на")
+
+
+# Zadaca 3 : Da se napravi programa vo koja korisnikot ke vnese strani na dva pravoagolnici, da se presmeta plostinata i da se proveri koj pravoagolnik e pogolem
+
+a1 = float(input("Внеси страна a на првиот правоаголник: "))
+b1 = float(input("Внеси страна b на првиот правоаголник: "))
+
+a2 = float(input("Внеси страна a на вториот правоаголник: "))
+b2 = float(input("Внеси страна b на вториот правоаголник: "))
+
+p1 = a1 * b1
+p2 = a2 * b2
+
+print("Плоштина на првиот:", p1)
+print("Плоштина на вториот:", p2)
+
+if p1 > p2:
+    print("Првиот правоаголник е поголем")
+elif p2 > p1:
+    print("Вториот правоаголник е поголем")
+else:
+    print("Правоаголниците се еднакви")
+
+
+# Zadaca 4 : Da se napravi programa vo koja korisnikot ke vnese goleminite na aglite na triagolnici, i da se proveri dali so tie golemini moze da se kreira triagolnik(zbirot treba da bide 180)
+
+agol1 = int(input("Внеси прв агол: "))
+agol2 = int(input("Внеси втор агол: "))
+agol3 = int(input("Внеси трет агол: "))
+
+if agol1 + agol2 + agol3 == 180:
+    print("Може да се формира триаголник")
+else:
+    print("НЕ може да се формира триаголник")
+
+
+# Zadaca 5 : Da se napravi programa vo koja korisnikot ke vnese broj i da se proveri dali toj broj e paren ili ne paren
+
+broj = int(input("Внеси број: "))
+
+if broj % 2 == 0:
+    print("Бројот е парен")
+else:
+    print("Бројот е непарен")
